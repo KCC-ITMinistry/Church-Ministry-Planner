@@ -1,0 +1,83 @@
+Privacy Policy – Church Ministry Planner Mobile App
+
+Welcome to the Church Ministry Planner application (“App”). The Church is committed to safeguarding your privacy and protecting your personal information. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application and related services.
+
+By using this App, you agree to the terms outlined below.
+
+1. Information We Collect
+
+We may collect the following types of information when you use the App:
+
+When you register, sign up for events, or contact us through the App, we may collect:
+- Name
+- Email address
+- Ministry involvement details
+
+a. Non-Personal Information & Device Identifiers
+
+We may automatically collect limited non-identifiable information, such as:
+- Device type, operating system, and app version
+- IP address
+- Randomly generated Device ID (UUID): This app generates a unique random identifier for your installation to manage session security and prevent unauthorized access. This is NOT your physical device's hardware identifier (IMEI/MEID) and cannot be tracked across other apps.
+- Usage data and interaction patterns
+- Crash logs and performance analytics
+
+This data helps us improve app stability, performance, and user experience.
+
+2. How We Use Your Information
+
+Your information is used to:
+- Process event registrations and other transactions
+- Communicate important updates, announcements, and church activities
+- Improve app functionality, content, and user experience
+- Maintain security, prevent fraud, and comply with legal obligations
+
+No spam. No funny business. Just ministry and service 🙏
+
+3. Sharing of Information
+
+We respect your privacy.
+
+We do not sell, trade, or rent your personal information. We may share information only:
+- With trusted service providers (e.g., Church Host/Ministry Team) strictly to operate the App
+- When required by law or legal process
+
+All third-party partners are contractually obligated to maintain strict confidentiality and data protection standards.
+
+4. Data Security
+
+We implement industry-standard security measures to protect your data from unauthorized access, loss, misuse, or disclosure.
+
+That said, no digital system is 100% bulletproof. By using the App, you acknowledge and accept this inherent risk.
+
+5. Analytics, Cookies & Tracking
+
+The App may use:
+- Analytics tools (such as Supabase or similar services)
+- Limited tracking technologies to understand usage patterns
+
+These help us improve features and performance. You can manage app permissions directly through your device settings.
+
+6. Your Rights & Choices
+
+Depending on your location, you may have the right to:
+- Access, correct, or request deletion of your personal data
+- Opt out of non-essential communications
+- Control app permissions via your device settings
+
+To exercise these rights, please contact us through the App or official church channels.
+
+7. Children’s Privacy
+
+This App is not intended for children under 13 years of age. We do not knowingly collect personal information from children. If such data is identified, we will delete it promptly.
+
+8. Changes to This Policy
+
+We may update this Privacy Policy periodically. Updates will be reflected within the App, and continued use indicates acceptance of the revised terms.
+
+9. Contact Us
+
+If you have any questions or concerns about this Privacy Policy, please contact the Church through our official communication channels or contact page.
+
+Thank you for trusting the Church.
+We value your privacy as much as your fellowship ❤️
